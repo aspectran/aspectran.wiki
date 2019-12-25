@@ -1,5 +1,8 @@
 Aspectran is a concise, easy-to-use Java application framework.
-Some of the widely used Java application frameworks are becoming more and more complex with more features as they mature. A typical example would be the Spring Framework. Aspectran is a single-structure, next-generation framework that incorporates some of the key features of the Spring Framework with new perspectives.
+Widely used Java application frameworks are becoming more and more complex with more functionality as they mature.
+We may use only a subset of the many features that the framework provides, or we may add or supplement functionality
+as a result of the lack of functionality or inconvenience. One of the framework we have used is the Spring Framework.
+Aspectran is a next-generation framework with a single structure that reflects some of the key features of Spring Framework.
 
 Aspectran consists of the following core functions:
 
@@ -26,11 +29,13 @@ The following packages based on the `com.aspectran.core` package exist to suppor
 
 * `com.aspectran.daemon`: Provides a daemon that runs Aspectran as a service in the background on Unix-based or Windows operating systems
 * `com.aspectran.embed`: Provides an interface that can be used by embedding Aspectran in Java applications
+* `com.aspectran.rss-lettuce`: Add-on package for providing session clustering via persistence to Redis using Lettuce as the client
 * `com.aspectran.shell`: Provides an interactive shell that lets you use or control Aspectran directly from the command line
 * `com.aspectran.shell-jline`: Provides an interactive shell using the feature-rich JLine
 * `com.aspectran.web`: Provides overall functionality for building web applications within a web application container
-* `com.aspectran.with.jetty`: Add-on package for integrating Embedded Jetty
-* `com.aspectran.with.mybatis`: Add-on package for integrating MyBatis
+* `com.aspectran.jetty`: Add-on package for integrating Embedded Jetty
+* `com.aspectran.mybatis`: Add-on package for integrating MyBatis
+* `com.aspectran.undertow`: Add-on package for integrating Embedded Undertow
 
 ## Building
 
@@ -61,10 +66,10 @@ To run the demo, simply use the following command after having build `Aspectran`
     
 ## Links
 
-* [Official Website](http://www.aspectran.com/)
-* [Aspectran Demo Site](http://demo.aspectran.com/)
-* [Skylark (Online Text to Speech Web APP)](http://skylark.aspectran.com/)
-* [API Reference](http://javadoc.io/doc/com.aspectran/aspectran-all)
+* [Official Website](https://aspectran.com/)
+* [Aspectran Demo Site](https://demo.aspectran.com/)
+* [Skylark (Online Text to Speech Web APP)](https://skylark.aspectran.com/)
+* [API Reference](https://javadoc.io/doc/com.aspectran/aspectran-all)
 
 ## License
 
