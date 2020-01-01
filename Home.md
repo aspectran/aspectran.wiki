@@ -1,3 +1,4 @@
+<img src="https://aspectran.com/images/info/aspectran_archtecture_diagram.png" width="50%" align="right" title="Aspectran Archtecture Diagram">
 Aspectran is a concise, easy-to-use Java application framework.
 Widely used Java application frameworks are becoming more and more complex with more functionality as they mature.
 We may use only a subset of the many features that the framework provides, or we may add or supplement functionality
