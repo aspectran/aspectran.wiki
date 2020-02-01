@@ -1,11 +1,12 @@
-<img src="https://aspectran.com/images/info/aspectran_archtecture_diagram.png" width="50%" align="right" title="Aspectran Archtecture Diagram">
-Aspectran is a concise, easy-to-use Java application framework.
-Widely used Java application frameworks are becoming more and more complex with more functionality as they mature.
-We may use only a subset of the many features that the framework provides, or we may add or supplement functionality
-as a result of the lack of functionality or inconvenience. One of the framework we have used is the Spring Framework.
-Aspectran is a next-generation framework with a single structure that reflects some of the key features of Spring Framework.
+![Aspectran Archtecture Diagram](https://aspectran.com/images/info/aspectran_archtecture_diagram.png "Aspectran Archtecture Diagram")
 
-Aspectran consists of the following core functions:
+Aspectran is an intuitive and easy to use Java application framework.
+
+Aspectan's core features and built-in web application server make it easy to build 
+high-performance REST API services and enterprise web applications. It also provides 
+a consistent shell interface for creating simple command line applications.
+
+Aspectran consists of the following key features:
 
 * **Support multiple execution environments with identical configuration settings**  
   You can share the same configuration settings in different execution environments, such as Web and CLI-based applications.
@@ -38,6 +39,92 @@ The following packages based on the `com.aspectran.core` package exist to suppor
 * `com.aspectran.mybatis`: Add-on package for integrating MyBatis
 * `com.aspectran.undertow`: Add-on package for integrating Embedded Undertow
 
+## Maven dependencies
+
+Use the following definition to use Aspectran in your maven project:
+
+```xml
+<dependency>
+  <groupId>com.aspectran</groupId>
+  <artifactId>aspectran-all</artifactId>
+  <version>6.6.0</version>
+</dependency>
+```
+
+Aspectran can also be used with more low-level jars:
+```xml
+<!-- To build a daemon application that runs in the background -->
+<dependency>
+  <groupId>com.aspectran</groupId>
+  <artifactId>aspectran-daemon</artifactId>
+  <version>6.6.0</version>
+</dependency>
+```
+```xml
+<!-- To embed Aspectran in your application -->
+<dependency>
+  <groupId>com.aspectran</groupId>
+  <artifactId>aspectran-embed</artifactId>
+  <version>6.6.0</version>
+</dependency>
+```
+```xml
+<!-- To provide session clustering via persistence to Redis using Lettuce as a client -->
+<dependency>
+  <groupId>com.aspectran</groupId>
+  <artifactId>aspectran-rss-lettuce</artifactId>
+  <version>6.6.0</version>
+</dependency>
+```
+```xml
+<!-- To build command-line based applications -->
+<dependency>
+  <groupId>com.aspectran</groupId>
+  <artifactId>aspectran-shell</artifactId>
+  <version>6.6.0</version>
+</dependency>
+```
+```xml
+<!-- To build command-line based applications that use the feature-rich JLine -->
+<dependency>
+  <groupId>com.aspectran</groupId>
+  <artifactId>aspectran-shell-jline</artifactId>
+  <version>6.6.0</version>
+</dependency>
+```
+```xml
+<!-- To build a servlet-based web application -->
+<dependency>
+  <groupId>com.aspectran</groupId>
+  <artifactId>aspectran-web</artifactId>
+  <version>6.6.0</version>
+</dependency>
+```
+```xml
+<!-- To build a web application server with embedded Jetty -->
+<dependency>
+  <groupId>com.aspectran</groupId>
+  <artifactId>aspectran-with-jetty</artifactId>
+  <version>6.6.0</version>
+</dependency>
+```
+```xml
+<!-- To build MyBatis applications on top of the Aspectran -->
+<dependency>
+  <groupId>com.aspectran</groupId>
+  <artifactId>aspectran-with-mybatis</artifactId>
+  <version>6.6.0</version>
+</dependency>
+```
+```xml
+<!-- To build a web application server with embedded Undertow -->
+<dependency>
+  <groupId>com.aspectran</groupId>
+  <artifactId>aspectran-with-undertow</artifactId>
+  <version>6.6.0</version>
+</dependency>
+```
+
 ## Building
 
 Requirements
@@ -64,11 +151,12 @@ To run the demo, simply use the following command after having build `Aspectran`
 ## Continuous Integration
 
 * [Travis](https://travis-ci.org/aspectran/aspectran)
-    
+
 ## Links
 
 * [Official Website](https://aspectran.com/)
 * [Aspectran Demo Site](https://demo.aspectran.com/)
+* [Aspectran Demo Site on GAE](https://demo-gae.aspectran.com/)
 * [Skylark (Online Text to Speech Web APP)](https://skylark.aspectran.com/)
 * [API Reference](https://javadoc.io/doc/com.aspectran/aspectran-all)
 
