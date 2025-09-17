@@ -1,20 +1,31 @@
 # Aspectran Documentation
 
+Find all the resources you need to learn and use the Aspectran framework here.
+We've organized it for easy navigation and access, including configuration guides, user guides, practical guides, and architectural documents.
+
 ## Overview
+
+Get an overview of Aspectran and understand its core concepts at a glance.
 
 *   [Aspectran Overview](https://aspectran.com/en/aspectran/overview/)
 
 ## Getting Started
 
+This guide will walk you through how to start an Aspectran project by creating a simple "Hello, World" command-line application.
+
 *   [Getting Started with Aspectran](https://aspectran.com/en/aspectran/getting-started/)
 
 ## Aspectran Configuration
+
+Configure Aspectran to fit your environment and needs.
 
 *   [Aspectran Basic Configuration Guide](https://aspectran.com/en/docs/guides/aspectran-configuration/)
 *   [Aspectran XML Configuration Guide](https://aspectran.com/en/docs/guides/aspectran-xml-configuration/)
 *   [Servlet-based Web Application Configuration](https://aspectran.com/en/docs/guides/aspectran-servlet-configuration/)
 
 ## User Guides
+
+Learn how to use Aspectran and get the most out of its features.
 
 *   [Aspectran User Guide](https://aspectran.com/en/aspectran/user-guide/)
 *   [Aspectran Beans: The Official Guide](https://aspectran.com/en/docs/guides/aspectran-beans/)
@@ -28,16 +39,20 @@
 
 ## Practical Guides
 
+Access hands-on guides to apply Aspectran effectively in real scenarios.
+
 *   [Aspectran Beans: A Practical Guide to IoC/DI](https://aspectran.com/en/docs/guides/practical-guide-to-beans/)
 *   [A Practical Guide to Aspectran Translets](https://aspectran.com/en/docs/guides/practical-guide-to-translets/)
 *   [A Practical Guide to PBE Token-Based Authentication](https://aspectran.com/en/docs/guides/practical-guide-to-pbe-token-based-authentication/)
 
 ## Architecture
 
+Understand the high-level architecture of Aspectran and its core components.
+
 *   [Designing for Sustainable Simplicity: The Aspectran Architectural Philosophy](https://aspectran.com/en/why-aspectran/)
 *   [Aspectran Architecture: An Integrated Deep Dive](https://aspectran.com/en/aspectran/architecture/) 
 
-### Architecture 상세
+Dive deeper into Aspectran’s architecture with detailed explanations.
  
 *   [ActivityContext Build Process: An In-Depth Analysis](https://aspectran.com/en/docs/architecture/activity-context-building/)
 *   [ActivityContext: The Heart of Aspectran](https://aspectran.com/en/docs/architecture/activity-context/)
@@ -57,6 +72,8 @@
 *   [Aspectran AOP Proxy Mechanism: `AbstractBeanProxy` and `ProxyActivity`](https://aspectran.com/en/docs/architecture/new-aop-proxy-mechanism/)
 
 ### Package Deep Dive
+
+Explore Aspectran’s packages in detail and understand their functionalities.
 
 *   Core Package
     *   [Aspectran Core Service](https://aspectran.com/en/docs/architecture/packages/aspectran-core-service/)
