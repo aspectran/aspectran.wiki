@@ -44,6 +44,8 @@ Access hands-on guides to apply Aspectran effectively in real scenarios.
 *   [Aspectran Beans: A Practical Guide to IoC/DI](https://aspectran.com/en/docs/guides/practical-guide-to-beans/)
 *   [A Practical Guide to Aspectran Translets](https://aspectran.com/en/docs/guides/practical-guide-to-translets/)
 *   [A Practical Guide to PBE Token-Based Authentication](https://aspectran.com/en/docs/guides/practical-guide-to-pbe-token-based-authentication/)
+*   [Guide to Applying Thymeleaf Layout in Aspectran](https://aspectran.com/en/docs/guides/practical-guide-to-thymeleaf-layout/)
+*   [Guide to Integrating Legacy Systems with Modern Aspectran Application Servers](https://aspectran.com/en/docs/guides/practical-guide-to-legacy-integration/)
 
 ## Architecture
 
