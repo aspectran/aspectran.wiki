@@ -53,6 +53,7 @@ Understand the high-level architecture of Aspectran and its core components.
 
 *   [Designing for Sustainable Simplicity: The Aspectran Architectural Philosophy](https://aspectran.com/en/why-aspectran/)
 *   [Aspectran Architecture: An Integrated Deep Dive](https://aspectran.com/en/aspectran/architecture/) 
+*   [Aspectran Architecture Diagrams](https://aspectran.com/en/docs/architecture/aspectran-architecture-diagrams/)
 
 Dive deeper into Aspectran’s architecture with detailed explanations.
  
