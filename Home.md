@@ -47,6 +47,7 @@ Access hands-on guides to apply Aspectran effectively in real scenarios.
 *   [Guide to Applying Thymeleaf Layout in Aspectran](https://aspectran.com/en/docs/guides/practical-guide-to-thymeleaf-layout/)
 *   [Guide to Integrating Legacy Systems with Modern Aspectran Application Servers](https://aspectran.com/en/docs/guides/practical-guide-to-legacy-integration/)
 *   [Using CORS (Cross-Origin Resource Sharing) in Aspectran](https://aspectran.com/en/docs/guides/practical-guide-to-cors/)
+*   [Practical Guide to Custom Type Converters](https://aspectran.com/en/docs/guides/practical-guide-to-type-converter/)
 
 ## Architecture
 
